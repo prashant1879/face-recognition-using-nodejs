@@ -1,4 +1,4 @@
-# Face Recognition API
+# Face Recognition API Using Node.JS
 
 Node.js Express API that compares an uploaded face image with reference photos and returns a **match percentage**. Uses TensorFlow.js **WASM** backend (no native bindings), so it runs on Windows and other platforms without build tools.
 
